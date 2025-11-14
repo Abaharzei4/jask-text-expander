@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ⚡ Jask Text Expander
 
 A lightweight and elegant Firefox WebExtension that automatically expands text shortcuts into longer, pre-saved snippets while you type.
@@ -276,3 +277,7 @@ This project is licensed under the MIT License—free for personal and commercia
 **Questions?** Check the documentation or visit our GitHub repository.
 
 *Jask Text Expander - Simple. Efficient. Open Source.*
+=======
+# jask-text-expander
+jask-text-expander is a lightweight extension designed for Firefox 145+. It lets you create custom text shortcuts that instantly expand into longer phrases, templates, or signatures. Built for Manifest V3, it offers fast, secure, and reliable text expansion across websites with a simple, easy-to-use interface.
+>>>>>>> 45069cfdddf761c48c5dc9750074a72f63345fde
