@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jask Text Expander - Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚡ Jask Text Expander</h1>
+    
+    <div class="success-message" id="successMessage"></div>
+    
+    <!-- Prefix Settings -->
+    <div class="form-section prefix-section">
+      <div class="form-group">
+        <label for="prefixInput">Trigger Character:</label>
+        <input 
+          type="text" 
+          id="prefixInput" 
+          class="prefix-input"
+          maxlength="1"
+          placeholder="/"
+          title="Enter a single character that triggers snippet expansion (e.g., / or ;)"
+        >
+      </div>
+      <p style="font-size: 12px; color: #7f8c8d; margin-top: 6px;">
+        Choose the character that starts your shortcuts. Type it before your snippet shortcut to expand.
+      </p>
+    </div>
+    
+    <!-- Add/Edit Form -->
+    <div class="form-section">
+      <h2 style="font-size: 16px; margin-bottom: 16px; color: #2c3e50;">Create or Edit Snippet</h2>
+      
+      <div class="form-group">
+        <label for="shortcutInput">Shortcut (without trigger):</label>
+        <input 
+          type="text" 
+          id="shortcutInput" 
+          placeholder="e.g., sig"
+          title="Enter your shortcut text (the trigger character will be added automatically)"
+        >
+      </div>
+      
+      <div class="form-group">
+        <label for="replacementInput">Replacement Text:</label>
+        <textarea 
+          id="replacementInput" 
+          placeholder="Enter the full text that will replace your shortcut..."
+          title="Enter the text you want to expand into"
+        ></textarea>
+      </div>
+      
+      <div class="button-group">
+        <button type="button" id="addBtn" class="primary">➕ Save Snippet</button>
+        <button type="button" id="clearBtn" class="secondary" style="display: none;">❌ Cancel</button>
+      </div>
+    </div>
+    
+    <!-- Backup & Restore -->
+    <div class="form-section">
+      <h2 style="font-size: 16px; margin-bottom: 16px; color: #2c3e50;">💾 Backup & Restore</h2>
+      <p style="font-size: 12px; color: #7f8c8d; margin-bottom: 12px;">
+        Export your snippets to a file or import previously saved snippets.
+      </p>
+      <div class="button-group">
+        <button type="button" id="exportBtn" class="primary">⬇️ Export Snippets</button>
+        <button type="button" id="importBtn" class="primary">⬆️ Import Snippets</button>
+        <input type="file" id="importFile" accept=".json" style="display: none;">
+      </div>
+    </div>
+    
+    <!-- Existing Snippets -->
+    <div class="snippet-list">
+      <h2>📋 Your Snippets</h2>
+      <div id="snippetContainer"></div>
+    </div>
+  </div>
+  
+  <script src="options.js"></script>
+</body>
+</html>
